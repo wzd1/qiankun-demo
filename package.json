@@ -1,0 +1,28 @@
+{
+  "name": "qiankun-demo",
+  "version": "1.0.0",
+  "description": "Qiankun 微前端 Demo",
+  "private": true,
+  "scripts": {
+    "install:all": "pnpm install:vue3-main && pnpm install:vue2-main && pnpm install:vue2-app1 && pnpm install:vue2-app2 && pnpm install:vue2-js-app1 && pnpm install:vue2-ts-app1 && pnpm install:vue2-ts-main && pnpm install:vue3-ts-vite-vben-main && pnpm install:vue3-ts-webpack-main",
+    "install:vue3-main": "cd vue3-main && pnpm install",
+    "install:vue2-main": "cd vue2-main && pnpm install", 
+    "install:vue2-app1": "cd vue2-app1 && pnpm install",
+    "install:vue2-app2": "cd vue2-app2 && pnpm install",
+    "install:vue2-js-app1": "cd vue2-js-app1 && pnpm install",
+    "install:vue2-ts-app1": "cd vue2-ts-app1 && pnpm install",
+    "install:vue2-ts-main": "cd vue2-ts-main && pnpm install",
+    "install:vue3-ts-vite-vben-main": "cd vue3-ts-vite-vben-main && pnpm install",
+    "install:vue3-ts-webpack-main": "cd vue3-ts-webpack-main && pnpm install",
+    "dev:basic": "concurrently \"cd vue3-main && pnpm dev\" \"cd vue2-app1 && pnpm serve\" \"cd vue2-app2 && pnpm serve\" \"cd vue2-js-app1 && pnpm serve\" \"cd vue2-ts-app1 && pnpm serve\"",
+    "dev:subapps": "concurrently \"cd vue2-app1 && pnpm serve\" \"cd vue2-app2 && pnpm serve\" \"cd vue2-js-app1 && pnpm serve\" \"cd vue2-ts-app1 && pnpm serve\"",
+    "dev:vue3-main": "cd vue3-main && pnpm dev",
+    "dev:vue2-main": "cd vue2-main && pnpm serve",
+    "dev:vue2-ts-main": "cd vue2-ts-main && pnpm serve",
+    "dev:vue3-ts-webpack-main": "cd vue3-ts-webpack-main && pnpm serve",
+    "dev:vue3-ts-vite-vben-main": "cd vue3-ts-vite-vben-main && pnpm dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
