@@ -28,15 +28,21 @@ export default {
 </script>
 
 <style scoped>
+body,
+h1 {
+  padding: 0;
+  margin: 0;
+}
 .home {
-  padding: 20px;
   text-align: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
 }
 
 .info {
   margin-top: 30px;
   padding: 20px;
-  background: #f5f5f5;
+  /* background: #f5f5f5; */
   border-radius: 8px;
 }
 

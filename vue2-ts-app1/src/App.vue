@@ -15,12 +15,19 @@ export default class App extends Vue {
 </script>
 
 <style>
+body,
+h1 {
+  padding: 0;
+  margin: 0;
+}
 .app {
   font-family: Avenir, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
   color: #2c3e50;
-  margin-top: 60px;
+  height: 100vh;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  color: #333;
 }
 </style>

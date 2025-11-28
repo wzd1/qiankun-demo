@@ -14,5 +14,10 @@ export default {
 <style scoped>
 .home {
   margin-top: 50px;
+  height: 100vh;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 20px;
+  text-align: center;
 }
 </style>

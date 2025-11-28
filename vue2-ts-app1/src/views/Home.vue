@@ -1,5 +1,5 @@
 <template>
-  <div class="home">
+  <div class="home" :class="{ 'qiankun-child': isQiankun }">
     <h1>Vue2 TS 子应用</h1>
     <p>这是一个基于 Vue 2 + TypeScript 的微前端子应用</p>
     <div class="info">
@@ -31,6 +31,18 @@ export default class Home extends Vue {
 .home {
   padding: 20px;
   text-align: center;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  color: #333;
+}
+
+/* 独立运行时全屏 */
+.home:not(.qiankun-child) {
+  height: 100vh;
+}
+
+/* 微前端环境中适应容器 */
+.home.qiankun-child {
+  min-height: 400px;
 }
 
 .info {

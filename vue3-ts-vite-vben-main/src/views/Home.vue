@@ -1,11 +1,8 @@
 <template>
   <div class="home">
-    <h1>Vue3 TS Vite Vben 主应用</h1>
+    <h1>Vben Admin 主应用首页</h1>
+    <h1>Vue3 TS Vite Vben 主应用测试</h1>
     <p>这是一个基于 Vue 3 + TypeScript + Vite + Ant Design Vue 的微前端主应用</p>
-    <nav>
-      <router-link to="/vue2-ts-app1">Vue2 TS 子应用</router-link>
-    </nav>
-    <div id="subapp-container"></div>
   </div>
 </template>
 

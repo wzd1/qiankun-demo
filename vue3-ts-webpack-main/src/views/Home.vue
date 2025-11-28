@@ -34,5 +34,7 @@ nav a {
   margin-top: 20px;
   border: 1px solid #ddd;
   min-height: 400px;
+  overflow: hidden;
+  border-radius: 8px;
 }
 </style>
